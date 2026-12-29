@@ -1,0 +1,93 @@
+{
+  "scheme": "dark",
+  "colors": {
+    "background": "#000000",
+    "card": "#121619",
+    "text": "#F4F8F6",
+    "muted": "#8A9A95",
+    "button": "#10D9A3",
+    "buttonText": "#05221C",
+    "status": "#10D9A3",
+    "social": "#10D9A3",
+    "accent": "#10D9A3"
+  },
+  "background": {
+    "style": "solid"
+  },
+  "cards": "glow",
+  "bar": "solid",
+  "radius": 20,
+  "character": "35e6140caf6e4d679fcc6a265e56eea3",
+  "characterCredit": "Sketchfab",
+  "tabs": [
+    {
+      "id": "home",
+      "title": "Home",
+      "icon": "house.fill",
+      "hidden": false
+    },
+    {
+      "id": "social",
+      "title": "Visual",
+      "icon": "eye.fill",
+      "hidden": false
+    },
+    {
+      "id": "skins",
+      "title": "Ajustes",
+      "icon": "gearshape.fill",
+      "hidden": false
+    },
+    {
+      "id": "functions",
+      "title": "Info",
+      "icon": "info.circle.fill",
+      "hidden": false
+    }
+  ],
+  "hidden": [
+    "home.summary",
+    "home.skinsButton"
+  ],
+  "modules": [
+    {
+      "name": "Aimdrag",
+      "detail": "Cuenta rojo (Sobre cabeza)",
+      "icon": "scope"
+    },
+    {
+      "name": "Cuello",
+      "detail": "Cuenta rojo (Zona cervical)",
+      "icon": "target"
+    },
+    {
+      "name": "Pecho",
+      "detail": "Cuenta rojo en el (Torso)",
+      "icon": "dot.viewfinder"
+    }
+  ],
+  "texts": {
+    "login.title": "FILADELFIA",
+    "login.subtitle": "Ingresa tu Key de acceso",
+    "login.placeholder": "Ingresa tu Key de acceso",
+    "login.button": "Entrar",
+    "login.footer": " ",
+    "home.status": "Activo",
+    "home.subtitle": "Free Fire",
+    "home.stageLabel": "PERSONAJE 3D",
+    "home.installed": "MÓDULOS DE ENFOQUE VISUAL",
+    "social.title": "Redes FILADELFIA",
+    "social.developerName": "FILADELFIA",
+    "social.developerText": "Desarrollador oficial"
+  },
+  "links": {
+    "developer": "https://discord.gg/filadelfia",
+    "community": "https://discord.gg/filadelfia"
+  },
+  "screens": {
+    "login": {
+      "panel": "card",
+      "field": "outline"
+    }
+  }
+}
